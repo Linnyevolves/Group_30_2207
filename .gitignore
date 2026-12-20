@@ -1,1 +1,10 @@
+# Visual Studio temporary files
+.vs/
+**/.vs/
 
+# Build folders
+bin/
+obj/
+
+# Environment secrets
+.env

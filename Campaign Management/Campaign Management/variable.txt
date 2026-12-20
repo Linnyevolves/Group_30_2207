@@ -1,0 +1,99 @@
+﻿LOGIN
+
+Dim email As String
+Dim password As String
+Dim loginAttempts As Integer
+Dim isLoggedIn As Boolean
+Dim userRole As String
+
+EMPLOYEE_REGISTRATION
+
+Dim employeeID As Integer
+Dim employeeName As String
+Dim employeeEmail As String
+Dim employeePhone As String
+Dim employeePassword As String
+Dim employeeRole As String
+Dim assignedSection As String
+Dim registrationDate As DateTime
+Dim isActive As Boolean
+
+CAMPAIGN_REGISTRATION
+
+Dim campaignID As Integer
+Dim campaignName As String
+Dim campaignDescription As String
+Dim campaignObjective As String
+Dim campaignType As String
+Dim startDate As DateTime
+Dim endDate As DateTime
+Dim campaignBudget As Decimal
+Dim campaignStatus As String
+Dim managerID As Integer
+
+TARGET_CUSTOMERS
+
+Dim targetCustomerID As Integer
+Dim targetGroupName As String
+Dim minimumAge As Integer
+Dim maximumAge As Integer
+Dim customerLocation As String
+Dim customerInterests As String
+Dim customerCategory As String
+Dim preferredPlatform As String
+Dim estimatedAudienceSize As Integer
+Dim campaignID As Integer
+
+CAMPAIGN_ENGAGEMENT
+
+Dim engagementID As Integer
+Dim campaignID As Integer
+Dim likesCount As Integer
+Dim commentsCount As Integer
+Dim sharesCount As Integer
+Dim attendanceCount As Integer
+Dim engagementType As String
+Dim engagementDate As DateTime
+
+PARTICIPANT_CONTRIBUTIONS
+
+Dim contributionID As Integer
+Dim participantName As String
+Dim contributionType As String
+Dim contributionDescription As String
+Dim contributionDate As DateTime
+Dim campaignID As Integer
+Dim supportValue As Decimal
+
+BUDGET_MANAGEMENT
+
+Dim budgetID As Integer
+Dim campaignID As Integer
+Dim allocatedBudget As Decimal
+Dim amountSpent As Decimal
+Dim remainingBudget As Decimal
+Dim expenseDescription As String
+Dim expenseDate As DateTime
+
+LEAD_MANAGEMENT
+
+Dim leadID As Integer
+Dim leadName As String
+Dim leadContact As String
+Dim leadSource As String
+Dim leadStatus As String
+Dim leadDate As DateTime
+Dim campaignID As Integer
+Dim followUpDate As DateTime
+
+CAMPAIGN_RESULTS
+
+Dim resultID As Integer
+Dim campaignID As Integer
+Dim totalParticipants As Integer
+Dim totalLeads As Integer
+Dim convertedLeads As Integer
+Dim conversionRate As Decimal
+Dim totalExpenses As Decimal
+Dim campaignPerformance As String
+Dim resultDate As DateTime
